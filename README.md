@@ -2,7 +2,13 @@
 
 Photoshop 插件的公开下载与更新源。源码仓库保持私密；这里只发布安装器及校验文本。安装包包含可提取的客户端代码，不是源码保密措施。
 
-## 最新版本 0.8.44
+## 最新版本 0.8.45
+
+在 **能力导航 → 参考图复刻 → 产品场景图** 中选一张场景参考图，为当前商品图层生成新背景。预览满意后可将商品主体、接触阴影和背景分层置入 Photoshop，再分别调整。已抠好的矩形包装可选择「使用图层现有轮廓」保留四角。
+
+[下载 Windows 完整安装器](https://github.com/Zeevway/photoshop-gpt-assistant-releases/releases/download/v0.8.45/GPT-Photoshop-Assistant-0.8.45-Setup.exe) · [查看更新说明](https://github.com/Zeevway/photoshop-gpt-assistant-releases/releases/tag/v0.8.45) · [SHA-256](https://github.com/Zeevway/photoshop-gpt-assistant-releases/releases/download/v0.8.45/GPT-Photoshop-Assistant-0.8.45-Setup-SHA256.txt)
+
+## 0.8.44 历史记录
 
 本版修复了“涂画生成”在首次打开时误报参考范围的问题。保持默认的“整张画布”即可进入涂画窗口，左侧画草图，右侧查看本机预览。首次使用本机预览需要兼容的 NVIDIA GPU、ComfyUI、SD 1.5 和 LCM 权重。
 
