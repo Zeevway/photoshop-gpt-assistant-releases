@@ -2,11 +2,11 @@
 
 Photoshop 插件的公开下载与更新源。源码仓库保持私密；这里只发布安装器及校验文本。安装包包含可提取的客户端代码，不是源码保密措施。
 
-## 最新版本 0.8.43
+## 最新版本 0.8.44
 
-Photoshop 的「涂画生成」支持本机实时预览、对象锁定和可选的云端识别。首次使用本机预览需配置 NVIDIA CUDA、ComfyUI、SD 1.5 和 LCM 模型环境。
+本版修复了“涂画生成”在首次打开时误报参考范围的问题。保持默认的“整张画布”即可进入涂画窗口，左侧画草图，右侧查看本机预览。首次使用本机预览需要兼容的 NVIDIA GPU、ComfyUI、SD 1.5 和 LCM 权重。
 
-[下载 Windows 完整安装器](https://github.com/Zeevway/photoshop-gpt-assistant-releases/releases/download/v0.8.43/GPT-Photoshop-Assistant-0.8.43-Setup.exe) · [查看更新说明](https://github.com/Zeevway/photoshop-gpt-assistant-releases/releases/tag/v0.8.43) · [SHA-256](https://github.com/Zeevway/photoshop-gpt-assistant-releases/releases/download/v0.8.43/GPT-Photoshop-Assistant-0.8.43-Setup-SHA256.txt)
+[下载 Windows 完整安装器](https://github.com/Zeevway/photoshop-gpt-assistant-releases/releases/download/v0.8.44/GPT-Photoshop-Assistant-0.8.44-Setup.exe) · [查看更新说明](https://github.com/Zeevway/photoshop-gpt-assistant-releases/releases/tag/v0.8.44) · [SHA-256](https://github.com/Zeevway/photoshop-gpt-assistant-releases/releases/download/v0.8.44/GPT-Photoshop-Assistant-0.8.44-Setup-SHA256.txt) · [0.8.43 发布记录](https://github.com/Zeevway/photoshop-gpt-assistant-releases/releases/tag/v0.8.43)
 
 ## 0.8.28 历史记录
 
