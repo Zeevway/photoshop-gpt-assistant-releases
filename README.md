@@ -2,7 +2,13 @@
 
 Photoshop 插件的公开下载与更新源。源码仓库保持私密；这里只发布安装器及校验文本。安装包包含可提取的客户端代码，不是源码保密措施。
 
-## 最新版本：0.8.28
+## 最新版本 0.8.43
+
+Photoshop 的「涂画生成」支持本机实时预览、对象锁定和可选的云端识别。首次使用本机预览需配置 NVIDIA CUDA、ComfyUI、SD 1.5 和 LCM 模型环境。
+
+[下载 Windows 完整安装器](https://github.com/Zeevway/photoshop-gpt-assistant-releases/releases/download/v0.8.43/GPT-Photoshop-Assistant-0.8.43-Setup.exe) · [查看更新说明](https://github.com/Zeevway/photoshop-gpt-assistant-releases/releases/tag/v0.8.43) · [SHA-256](https://github.com/Zeevway/photoshop-gpt-assistant-releases/releases/download/v0.8.43/GPT-Photoshop-Assistant-0.8.43-Setup-SHA256.txt)
+
+## 0.8.28 历史记录
 
 [下载 Windows 完整安装器](https://github.com/Zeevway/photoshop-gpt-assistant-releases/releases/download/v0.8.28/GPT-Photoshop-Assistant-0.8.28-Setup.exe) · [查看更新说明](https://github.com/Zeevway/photoshop-gpt-assistant-releases/releases/tag/v0.8.28) · [SHA-256](https://github.com/Zeevway/photoshop-gpt-assistant-releases/releases/download/v0.8.28/GPT-Photoshop-Assistant-0.8.28-Setup-SHA256.txt)
 
