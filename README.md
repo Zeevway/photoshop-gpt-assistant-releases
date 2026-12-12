@@ -2,7 +2,13 @@
 
 Photoshop 插件的公开下载与更新源。源码仓库保持私密；这里只发布安装器及校验文本。安装包包含可提取的客户端代码，不是源码保密措施。
 
-## 最新版本 0.8.45
+## 最新版本 0.8.46
+
+打开 Photoshop 插件的「运行」页，首屏可以直接点「改选区」「抠出主体」「给商品换背景」或「边画边生成」。还可以在「找工具」中输入“擦掉条码”“商品换背景”或“边画边看”。面板较矮时，点「写指令」可回到当前聊天草稿。
+
+[下载 Windows 完整安装器](https://github.com/Zeevway/photoshop-gpt-assistant-releases/releases/download/v0.8.46/GPT-Photoshop-Assistant-0.8.46-Setup.exe) · [查看更新说明](https://github.com/Zeevway/photoshop-gpt-assistant-releases/releases/tag/v0.8.46) · [SHA-256](https://github.com/Zeevway/photoshop-gpt-assistant-releases/releases/download/v0.8.46/GPT-Photoshop-Assistant-0.8.46-Setup-SHA256.txt)
+
+## 0.8.45 历史记录
 
 在 **能力导航 → 参考图复刻 → 产品场景图** 中选一张场景参考图，为当前商品图层生成新背景。预览满意后可将商品主体、接触阴影和背景分层置入 Photoshop，再分别调整。已抠好的矩形包装可选择「使用图层现有轮廓」保留四角。
 
