@@ -1,0 +1,4 @@
+*.exe -text
+*.ccx -text
+*.zip -text
+release/3.0.0/*-Setup-SHA256.txt -text whitespace=cr-at-eol
