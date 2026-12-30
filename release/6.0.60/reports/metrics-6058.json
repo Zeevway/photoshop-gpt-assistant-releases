@@ -1,0 +1,214 @@
+{
+  "build": {
+    "version": "6.0.58",
+    "commit": "204768891f29d3c40f31dbcac1ef901df4359a2b",
+    "clean": true,
+    "sourceSha256": "2bdfd937699fe4ba7c1c30ab0780564b167c615dc81188f124ac9eafb8eb4e2f",
+    "installer": {
+      "sha256": "3e11170a6ae0e9adaae7c218ac69aed195f560fdd3c06785e62567ad5e5b82f5",
+      "verified": true
+    }
+  },
+  "blind": [
+    {
+      "system": "4.0.2",
+      "criteria": "OUT-06",
+      "verdict": [
+        false,
+        false,
+        true
+      ],
+      "grade": [
+        2,
+        1,
+        5
+      ],
+      "disagreements": [
+        "quality",
+        "preservation"
+      ]
+    },
+    {
+      "system": "3.0.0",
+      "criteria": "MAT-09",
+      "verdict": [
+        false,
+        true,
+        true
+      ],
+      "grade": [
+        5,
+        4,
+        4
+      ],
+      "disagreements": []
+    },
+    {
+      "system": "ChatGPT Web",
+      "criteria": "MAT-09",
+      "verdict": [
+        false,
+        true,
+        true
+      ],
+      "grade": [
+        5,
+        4,
+        4
+      ],
+      "disagreements": []
+    },
+    {
+      "system": "3.0.0",
+      "criteria": "OUT-06",
+      "verdict": [
+        false,
+        false,
+        true
+      ],
+      "grade": [
+        4,
+        2,
+        5
+      ],
+      "disagreements": [
+        "preservation"
+      ]
+    },
+    {
+      "system": "6.0.58",
+      "criteria": "OUT-06",
+      "verdict": [
+        true,
+        true,
+        true
+      ],
+      "grade": [
+        5,
+        5,
+        5
+      ],
+      "disagreements": []
+    },
+    {
+      "system": "6.0.58",
+      "criteria": "MAT-09",
+      "verdict": [
+        true,
+        true,
+        true
+      ],
+      "grade": [
+        4,
+        5,
+        5
+      ],
+      "disagreements": []
+    },
+    {
+      "system": "ChatGPT Web",
+      "criteria": "OUT-06",
+      "verdict": [
+        true,
+        true,
+        true
+      ],
+      "grade": [
+        4,
+        5,
+        4
+      ],
+      "disagreements": []
+    },
+    {
+      "system": "4.0.2",
+      "criteria": "MAT-09",
+      "verdict": [
+        false,
+        false,
+        true
+      ],
+      "grade": [
+        2,
+        1,
+        5
+      ],
+      "disagreements": [
+        "preservation"
+      ]
+    }
+  ],
+  "diagnostics": [
+    {
+      "id": "HV-01",
+      "status": "needs_review",
+      "elapsed": 35792,
+      "receipt": false,
+      "previewIndices": [
+        0,
+        0
+      ],
+      "mode": "no-verified-composite",
+      "same": true,
+      "httpStatus": [
+        200,
+        200
+      ]
+    },
+    {
+      "id": "HV-04",
+      "status": "completed",
+      "elapsed": 65334,
+      "receipt": true,
+      "previewIndices": [],
+      "mode": "measured-not-graded",
+      "selectionAfter": null,
+      "metrics": {
+        "rgbaSha256": "2080256b91cb542966ffedd48847ed2821ea90a4b46f31b08814b448d4eb9d05",
+        "changed": 718241,
+        "protectedCount": 289381,
+        "protectedChanged": 1381,
+        "backgroundLeaks": 0,
+        "handleHolePixels": 9450,
+        "handleHoleLeaks": 0,
+        "fgIntersection": 291099,
+        "fgUnion": 291231,
+        "alphaMAE": 0.18066604738313008,
+        "foregroundColorChanges": 0,
+        "zones": {
+          "finial": {
+            "pixels": 7657,
+            "missing": 0
+          },
+          "lid": {
+            "pixels": 27223,
+            "missing": 0
+          },
+          "spout": {
+            "pixels": 19002,
+            "missing": 1
+          },
+          "handle": {
+            "pixels": 27397,
+            "missing": 0
+          },
+          "body": {
+            "pixels": 194638,
+            "missing": 0
+          },
+          "base": {
+            "pixels": 13464,
+            "missing": 0
+          }
+        },
+        "iou": 0.9995467515477404
+      },
+      "same": false,
+      "httpStatus": [
+        200,
+        200,
+        200
+      ]
+    }
+  ]
+}

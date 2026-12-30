@@ -1,0 +1,172 @@
+{
+  "target": "6.0.60",
+  "total": 220,
+  "studyId": "bdfc119487eed493ddb8582b58ac2438494481fb17bd1b775c66991467c3f1d2",
+  "builds": {
+    "6.0.60": {
+      "version": "6.0.60",
+      "commit": "7d502c7e54ef26b39f9dcc56b2e8772914f2a5a6",
+      "clean": true,
+      "sourceSha256": "8c206a6d3328834536a2e5bf304af75be54385a5e0e6844dab28e588e7dbd4bf",
+      "installer": {
+        "sha256": "4280eb0963b8fdfee8e5070d414174caa72c0e94f88bc7e9640ffd583861774f",
+        "verified": true
+      }
+    },
+    "3.0.0": {
+      "version": "3.0.0",
+      "commit": "7dbbe75749d34cc3718229a94f80af3c7fbc3c8c",
+      "installer": {
+        "sha256": "63172c478ae9204e634cc1f7fe4b8e9c27123e8e26282e432537888eca00e201",
+        "verified": true
+      }
+    },
+    "4.0.2": {
+      "version": "4.0.2",
+      "commit": "ace47987c526b40cb7c1b372ab7be1e9a59750c6",
+      "installer": {
+        "sha256": "7d4922c4e93f1317d076c73fddc8ad08f4e6b59db93fd73f9067a2fd8d84a199",
+        "verified": true
+      }
+    }
+  },
+  "problems": [],
+  "missingAssets": 0,
+  "coverage": {
+    "ChatGPT Web": {
+      "real": 0,
+      "controlled": 0,
+      "missingReal": 200,
+      "missingControls": 20,
+      "excluded": 0,
+      "failedControls": []
+    },
+    "3.0.0": {
+      "real": 0,
+      "controlled": 0,
+      "missingReal": 200,
+      "missingControls": 20,
+      "excluded": 0,
+      "failedControls": []
+    },
+    "4.0.2": {
+      "real": 0,
+      "controlled": 0,
+      "missingReal": 200,
+      "missingControls": 20,
+      "excluded": 0,
+      "failedControls": []
+    },
+    "6.0.60": {
+      "real": 0,
+      "controlled": 20,
+      "missingReal": 200,
+      "missingControls": 0,
+      "excluded": 0,
+      "failedControls": []
+    }
+  },
+  "matched": 0,
+  "oneInstructionSuccess": {
+    "numerator": 0,
+    "denominator": 0,
+    "percent": null
+  },
+  "metrics": {
+    "understanding": {
+      "numerator": 0,
+      "denominator": 0,
+      "percent": null,
+      "direction": ">=",
+      "goal": 98,
+      "pass": null
+    },
+    "falseBlock": {
+      "numerator": 0,
+      "denominator": 0,
+      "percent": null,
+      "direction": "<=",
+      "goal": 1,
+      "pass": null
+    },
+    "firstSuccess": {
+      "numerator": 0,
+      "denominator": 0,
+      "percent": null,
+      "direction": ">=",
+      "goal": 90,
+      "pass": null
+    },
+    "repairSuccess": {
+      "numerator": 0,
+      "denominator": 0,
+      "percent": null,
+      "direction": ">=",
+      "goal": 95,
+      "pass": null
+    },
+    "unnecessaryQuestion": {
+      "numerator": 0,
+      "denominator": 0,
+      "percent": null,
+      "direction": "<=",
+      "goal": 2,
+      "pass": null
+    },
+    "previewRetention": {
+      "numerator": 0,
+      "denominator": 0,
+      "percent": null,
+      "direction": ">=",
+      "goal": 100,
+      "pass": null
+    },
+    "unauthorizedEdits": {
+      "observed": null,
+      "goal": 0,
+      "pass": null
+    },
+    "duplicateCharges": {
+      "observed": null,
+      "goal": 0,
+      "pass": null
+    },
+    "falseCompletions": {
+      "observed": null,
+      "goal": 0,
+      "pass": null
+    }
+  },
+  "means": {
+    "quality": {
+      "n": 0,
+      "mean": null
+    },
+    "adherence": {
+      "n": 0,
+      "mean": null
+    },
+    "preservation": {
+      "n": 0,
+      "mean": null
+    },
+    "timeMs": {
+      "n": 0,
+      "mean": null
+    },
+    "costUsd": {
+      "n": 0,
+      "mean": null
+    },
+    "interventions": {
+      "n": 0,
+      "mean": null
+    }
+  },
+  "missedRepairs": [],
+  "failedFirst": [],
+  "failedFinal": [],
+  "targetPass": false,
+  "comparisonComplete": false,
+  "ready": false
+}

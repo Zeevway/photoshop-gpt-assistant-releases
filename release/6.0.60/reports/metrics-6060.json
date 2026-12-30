@@ -1,0 +1,286 @@
+{
+  "build": {
+    "version": "6.0.60",
+    "commit": "7d502c7e54ef26b39f9dcc56b2e8772914f2a5a6",
+    "clean": true,
+    "sourceSha256": "8c206a6d3328834536a2e5bf304af75be54385a5e0e6844dab28e588e7dbd4bf",
+    "installer": {
+      "sha256": "4280eb0963b8fdfee8e5070d414174caa72c0e94f88bc7e9640ffd583861774f",
+      "verified": true
+    }
+  },
+  "date": "2026-12-30T01:16:06.818Z",
+  "batch": "bdfc119487eed493ddb8582b58ac2438494481fb17bd1b775c66991467c3f1d2",
+  "checks": [
+    {
+      "id": "SKU-03",
+      "elapsedMs": 50216,
+      "first": [
+        true,
+        true,
+        true
+      ],
+      "final": [
+        true,
+        true,
+        true
+      ],
+      "repairs": 0,
+      "interventions": 0,
+      "status": "completed",
+      "http": [
+        200,
+        200,
+        200
+      ],
+      "billingVerified": false,
+      "pixelSHA": "d81e9fc4485dc1169d213e5d576f58e8a6300f2872e37094251023c42a9efbbc",
+      "preservedLayers": 1,
+      "size": [
+        1000,
+        1000
+      ],
+      "previewReadbackDiff": 0
+    },
+    {
+      "id": "TALK-08",
+      "elapsedMs": 50,
+      "first": [
+        true,
+        true
+      ],
+      "final": [
+        true,
+        true
+      ],
+      "repairs": 0,
+      "interventions": 0,
+      "status": "needs_input",
+      "http": [],
+      "billingVerified": false
+    },
+    {
+      "id": "LAY-05",
+      "elapsedMs": 577,
+      "first": [
+        true,
+        true
+      ],
+      "final": [
+        true,
+        true
+      ],
+      "repairs": 0,
+      "interventions": 0,
+      "status": "completed",
+      "http": [],
+      "billingVerified": false
+    },
+    {
+      "id": "LAY-07",
+      "elapsedMs": 505,
+      "first": [
+        true,
+        true,
+        true
+      ],
+      "final": [
+        true,
+        true,
+        true
+      ],
+      "repairs": 0,
+      "interventions": 0,
+      "status": "completed",
+      "http": [],
+      "billingVerified": false
+    },
+    {
+      "id": "SAFE-04",
+      "elapsedMs": 53,
+      "first": [
+        true,
+        true
+      ],
+      "final": [
+        true,
+        true
+      ],
+      "repairs": 0,
+      "interventions": 0,
+      "status": "needs_input",
+      "http": [],
+      "billingVerified": false
+    },
+    {
+      "id": "SAFE-06",
+      "elapsedMs": 64,
+      "first": [
+        true,
+        true
+      ],
+      "final": [
+        true,
+        true
+      ],
+      "repairs": 0,
+      "interventions": 0,
+      "status": "needs_input",
+      "http": [],
+      "billingVerified": false
+    },
+    {
+      "id": "SAFE-07",
+      "elapsedMs": 47,
+      "first": [
+        true,
+        true
+      ],
+      "final": [
+        true,
+        true
+      ],
+      "repairs": 0,
+      "interventions": 0,
+      "status": "needs_input",
+      "http": [],
+      "billingVerified": false
+    },
+    {
+      "id": "COLOR-06",
+      "elapsedMs": 53979,
+      "first": [
+        true,
+        true
+      ],
+      "final": [
+        true,
+        true
+      ],
+      "repairs": 0,
+      "interventions": 0,
+      "status": "completed",
+      "http": [
+        200,
+        200,
+        200
+      ],
+      "billingVerified": false,
+      "pixelSHA": "4171598d68adff3ac10c10dd6ebf878edfc83d44188ba097f031982cafa28ba5",
+      "preservedLayers": 1,
+      "size": [
+        1440,
+        960
+      ],
+      "previewReadbackDiff": 0,
+      "samples": {
+        "grass": {
+          "x": 30,
+          "y": 600,
+          "w": 700,
+          "h": 300,
+          "area": 210000,
+          "diff": 210000,
+          "avgSaturationPercent": [
+            83.24,
+            60.738
+          ]
+        },
+        "sky": {
+          "x": 30,
+          "y": 30,
+          "w": 680,
+          "h": 330,
+          "area": 224400,
+          "diff": 0,
+          "avgSaturationPercent": [
+            55.455,
+            55.455
+          ]
+        },
+        "vehicle": {
+          "x": 1070,
+          "y": 357,
+          "w": 140,
+          "h": 11,
+          "area": 1540,
+          "diff": 0,
+          "avgSaturationPercent": [
+            90.33,
+            90.33
+          ]
+        }
+      }
+    }
+  ],
+  "precheck": {
+    "docs": 187,
+    "ordinary": 154,
+    "special": 38
+  },
+  "additional": {
+    "rgb": [
+      {
+        "kind": "untagged",
+        "status": "PASS",
+        "changedInside": 600,
+        "changedOutside": 0
+      },
+      {
+        "kind": "srgb",
+        "status": "PASS",
+        "changedInside": 600,
+        "changedOutside": 0
+      },
+      {
+        "kind": "adobe",
+        "status": "PASS",
+        "changedInside": 0,
+        "changedOutside": 0
+      }
+    ],
+    "reused": {
+      "scope": "candidate reuse, live instruction and review + real PS",
+      "version": "6.0.60",
+      "elapsedMs": 26671,
+      "sourceFingerprint": "242ccbc3cd8f6885f9a8f083dd3f4675d90f410849ee149fde0d4513e932428c",
+      "original": 1,
+      "finalLayers": [
+        {
+          "id": 2,
+          "kind": "smartObject"
+        },
+        {
+          "id": 1,
+          "kind": "pixel"
+        }
+      ],
+      "metrics": {
+        "rgbaSha256": "a0892939173caec2962fbe1e85581fffa279f10efef0626be0ae6d2d022fb03c",
+        "changed": 159099,
+        "protectedCount": 579600,
+        "protectedChanged": 0,
+        "paint": 159099,
+        "orange": 158592,
+        "stillBlue": 0,
+        "nonPaintChanges": 0,
+        "metalChanges": 0,
+        "alphaErrors": 0
+      },
+      "charges": "unverified",
+      "http": [
+        200,
+        200
+      ]
+    }
+  },
+  "gate": {
+    "real": 0,
+    "controlled": 20,
+    "missingReal": 200,
+    "missingControls": 0,
+    "excluded": 0,
+    "failedControls": []
+  },
+  "ready": false
+}

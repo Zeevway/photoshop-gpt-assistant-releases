@@ -3,3 +3,5 @@
 *.zip -text
 release/3.0.0/*-Setup-SHA256.txt -text whitespace=cr-at-eol
 release/5.0.4/*-Setup-SHA256.txt -text whitespace=cr-at-eol
+release/6.0.60/*-Setup-SHA256.txt -text whitespace=cr-at-eol
+release/6.0.60/reports/*.csv text eol=lf
